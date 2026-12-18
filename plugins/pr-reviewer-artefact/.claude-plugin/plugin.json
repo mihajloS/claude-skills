@@ -1,0 +1,7 @@
+{
+  "name": "pr-reviewer-artefact",
+  "version": "0.1.0",
+  "description": "Builds a claude.ai artifact that explains one pull request to its reviewer, with the data, APIs and behavior it changes shown in tables",
+  "author": { "name": "Mihajlo Supic" },
+  "repository": "https://github.com/mihajloS/claude-skills"
+}

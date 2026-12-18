@@ -1,0 +1,12 @@
+{
+  "name": "mihajlo-skills",
+  "owner": { "name": "Mihajlo Supic" },
+  "description": "Skills for Claude Code that are worth sharing with the team",
+  "plugins": [
+    {
+      "name": "pr-reviewer-artefact",
+      "source": "./plugins/pr-reviewer-artefact",
+      "description": "Builds a claude.ai artifact that explains one pull request to its reviewer"
+    }
+  ]
+}
